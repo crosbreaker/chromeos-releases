@@ -24,7 +24,7 @@ jobs:
       - name: install deps
         run: |
           set -x
-          sudo apt update && sudo apt install -y vboot-kernel-utils binwalk pcre2grep
+          sudo apt update && sudo apt install -y vboot-kernel-utils binwalk pcre2-utils
           python3 -m venv .venv
           source .venv/bin/activate
           pip3 install -r requirements.txt
